@@ -1,7 +1,8 @@
 # Equivarianza como prior físico en difusión de video
 
-Material del TPF de Visión Artificial Avanzada (UdeSA). Este repositorio acompaña al póster: acá están
-los videos, las evaluaciones crudas y los scripts que rehacen cada figura y cada número.
+Material del TPF de Visión Artificial Avanzada (UdeSA). Este repositorio acompaña al
+**[póster](poster.pdf)**: acá están los videos, las evaluaciones crudas y los scripts que rehacen cada
+figura y cada número.
 
 ![Generación por texto, cuatro escenarios](gifs/por_texto_4_escenarios.gif)
 
